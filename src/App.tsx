@@ -1,4 +1,5 @@
 import { ImageGallery } from "@/components/image-gallery"
+import { Layout } from "@/components/layout"
 
 const sampleImages = [
   {
@@ -41,6 +42,7 @@ const sampleImages = [
 
 export function App() {
   return (
+      <Layout>
     <main className="min-h-screen bg-background">
       <div className="mx-auto max-w-6xl px-4 py-12">
         <header className="mb-10 text-center">
@@ -55,6 +57,7 @@ export function App() {
         <ImageGallery images={sampleImages} columns={3} gap="md" />
       </div>
     </main>
+      </Layout>
   )
 }
 
